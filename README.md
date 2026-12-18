@@ -1,4 +1,4 @@
-# 01 — IR Object Alarm
+# IR Object Alarm
 
 Beginner digital I/O project. The FC-51 IR obstacle sensor outputs a digital LOW when it
 detects an object in range (range is adjustable via the onboard potentiometer). When
